@@ -1,0 +1,14 @@
+node_modules/
+__pycache__/
+.env
+.pytest_cache/
+.hypothesis/
+.vscode/
+.kiro/
+dist/
+project-browser-data.json
+*.pyc
+*.pyo
+*.db
+*.pkl
+*.sqlite3

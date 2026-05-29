@@ -1,0 +1,166 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "route_001",
+        "name": "Civil Lines → Naini Bridge Safe Corridor",
+        "from": "Civil Lines",
+        "to": "Naini (High Ground)",
+        "distance_km": 4.2,
+        "capacity": "High",
+        "description": "Main arterial road via MG Marg. Stays above flood plain.",
+        "assembly_point": "Naini Industrial Area Relief Camp",
+        "assembly_lat": 25.4200,
+        "assembly_lng": 81.9000,
+        "triggers": ["Civil Lines", "Daraganj", "Colonelganj"]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [81.8350, 25.4650],
+          [81.8420, 25.4580],
+          [81.8550, 25.4500],
+          [81.8700, 25.4400],
+          [81.8850, 25.4300],
+          [81.9000, 25.4200]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "route_002",
+        "name": "Daraganj → Jhunsi Elevated Route",
+        "from": "Daraganj",
+        "to": "Jhunsi (High Ground)",
+        "distance_km": 3.8,
+        "capacity": "Medium",
+        "description": "Cross via Shastri Bridge to Jhunsi plateau. Avoid river bank road.",
+        "assembly_point": "Jhunsi Government School Relief Camp",
+        "assembly_lat": 25.4550,
+        "assembly_lng": 81.9200,
+        "triggers": ["Daraganj", "Salori", "Bahadurganj"]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [81.8450, 25.4700],
+          [81.8600, 25.4680],
+          [81.8750, 25.4650],
+          [81.8900, 25.4600],
+          [81.9050, 25.4570],
+          [81.9200, 25.4550]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "route_003",
+        "name": "Salori → Phaphamau High Ground",
+        "from": "Salori",
+        "to": "Phaphamau",
+        "distance_km": 5.1,
+        "capacity": "High",
+        "description": "NH-19 northbound. Elevated highway stays clear during moderate floods.",
+        "assembly_point": "Phaphamau Bus Terminal Relief Camp",
+        "assembly_lat": 25.5100,
+        "assembly_lng": 81.8700,
+        "triggers": ["Salori", "Bahadurganj", "Rajapur"]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [81.8500, 25.4600],
+          [81.8520, 25.4700],
+          [81.8540, 25.4800],
+          [81.8560, 25.4900],
+          [81.8600, 25.5000],
+          [81.8700, 25.5100]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "route_004",
+        "name": "Colonelganj → Allahabad University Campus",
+        "from": "Colonelganj",
+        "to": "University Area (High Ground)",
+        "distance_km": 2.9,
+        "capacity": "Medium",
+        "description": "Via Thornhill Road to University campus on elevated ground.",
+        "assembly_point": "Allahabad University Sports Ground",
+        "assembly_lat": 25.4600,
+        "assembly_lng": 81.8200,
+        "triggers": ["Colonelganj", "Chowk", "Atala"]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [81.8400, 25.4450],
+          [81.8380, 25.4480],
+          [81.8350, 25.4510],
+          [81.8300, 25.4540],
+          [81.8250, 25.4570],
+          [81.8200, 25.4600]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "route_005",
+        "name": "Rajapur → Bamrauli Airport Road",
+        "from": "Rajapur",
+        "to": "Bamrauli (High Ground)",
+        "distance_km": 6.3,
+        "capacity": "High",
+        "description": "Airport road is elevated and maintained. Suitable for vehicles and buses.",
+        "assembly_point": "Bamrauli Air Force Station Gate Relief Point",
+        "assembly_lat": 25.4400,
+        "assembly_lng": 81.7300,
+        "triggers": ["Rajapur", "Mumfordganj", "Kydganj"]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [81.8100, 25.4350],
+          [81.7900, 25.4360],
+          [81.7700, 25.4370],
+          [81.7500, 25.4380],
+          [81.7300, 25.4400]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "route_006",
+        "name": "Bahadurganj → Naini via Yamuna Bridge",
+        "from": "Bahadurganj",
+        "to": "Naini",
+        "distance_km": 7.5,
+        "capacity": "High",
+        "description": "Cross Yamuna via New Yamuna Bridge. Naini is on higher ground south of river.",
+        "assembly_point": "Naini Degree College Relief Camp",
+        "assembly_lat": 25.3900,
+        "assembly_lng": 81.9100,
+        "triggers": ["Bahadurganj", "Chowk", "Daraganj", "Salori"]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [81.8600, 25.4500],
+          [81.8700, 25.4400],
+          [81.8800, 25.4300],
+          [81.8900, 25.4200],
+          [81.9000, 25.4100],
+          [81.9100, 25.3900]
+        ]
+      }
+    }
+  ]
+}
